@@ -1,6 +1,6 @@
-- 👋 Hi, I’m @AleemPasha07
-- 👀 I’m interested in Front-End-Development
-- 🌱 I’m currently learning React
+- 👋 Hi, I’m @AleemPashaDev
+- 👀 I’m interested in MERN-STACK-Development
+- 🌱 I’m currently learning Node.js
 - 💞️ I’m looking to collaborate on New Project
 - 📫 How to reach me aleempashadev@gmail.com
 - 😄 Pronouns: Male
